@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quantum-readiness-agent"
+version = "0.1.0"
+description = "Quantum readiness checker and cryptographic discovery agent: find quantum-vulnerable crypto in TLS, SSH, certificates and code."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "py7hagoras" }]
+keywords = ["post-quantum", "pqc", "ml-kem", "tls", "ssh", "cryptography", "cbom", "security"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security :: Cryptography",
+  "Environment :: Console",
+]
+dependencies = ["cryptography>=44", "rich>=13"]
+
+[project.optional-dependencies]
+ai = ["anthropic>=0.75"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+qready = "qready.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/py7hagoras/quantum-readiness-agent"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qready"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

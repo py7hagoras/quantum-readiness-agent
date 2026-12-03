@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+report*.html
+report*.json
+report*.md
+cbom*.json
+!docs/sample-report.html

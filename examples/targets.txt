@@ -1,0 +1,7 @@
+# One target per line. Bare hostnames get TLS on 443 (or port discovery with --discover).
+cloudflare.com
+https://www.google.com
+github.com:443
+ssh://github.com
+# Local paths scan certificates, keys and source code
+./examples/demo-app
