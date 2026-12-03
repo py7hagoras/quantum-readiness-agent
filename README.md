@@ -1,5 +1,9 @@
 # quantum-readiness-agent
 
+[![CI](https://github.com/py7hagoras/quantum-readiness-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/py7hagoras/quantum-readiness-agent/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **`qready` finds the cryptography that a quantum computer will break, and tells you what to fix first.**
 
 It is a defensive discovery tool. Point it at your servers, certificate stores and source code, and it builds a
@@ -25,6 +29,13 @@ Now: protect data in transit from harvest-now-decrypt-later
 ```
 
 The output above is illustrative. See a real [sample HTML report](docs/sample-report.html) (from scanning `examples/demo-app`; download it and open it in a browser).
+
+## Quick start
+
+```bash
+pip install git+https://github.com/py7hagoras/quantum-readiness-agent.git
+qready scan cloudflare.com ssh://github.com --html report.html
+```
 
 ## Why this matters
 
